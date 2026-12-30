@@ -23,7 +23,7 @@ docutils==0.15.2
 entrypoints==0.3
 enum-compat==0.0.3
 htmlmin==0.1.12
-idna==2.9
+idna==3.15
 ImageHash==4.1.0
 imbalanced-learn==0.7.0
 imblearn==0.0
